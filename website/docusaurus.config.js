@@ -76,7 +76,7 @@ const config = {
         copyright: `Copyright © ${new Date().getFullYear()} Yi Kuang — ScalaDL-Light. Built with Docusaurus.`,
       },
       prism: {
-        additionalLanguages: ["scala", "bash"],
+        additionalLanguages: ["bash"],
       },
     }),
 };

@@ -1,0 +1,14 @@
+target/
+project/target/
+project/project/
+.bloop/
+.metals/
+.bsp/
+*.class
+*.log
+
+# Docusaurus report site
+website/node_modules/
+website/build/
+website/.docusaurus/
+website/.cache-loader/
